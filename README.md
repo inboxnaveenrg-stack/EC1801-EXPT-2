@@ -125,5 +125,5 @@ Output
 <img width="1600" height="898" alt="image" src="https://github.com/user-attachments/assets/bf352c79-21f6-4818-9508-368300d56935" />
 
 
-•	What is the difference between $dumpfile and $dumpvars?
+
 
